@@ -5,7 +5,11 @@ plugins {
 
 android {
     namespace = "com.example.liquidlauncher"
-    compileSdk = 37                       // 36'da bağımlılık hatası çıkarsa 36 yapıp dene
+    compileSdk {
+    version = release(37) {
+        minorApiLevel = 1
+    }
+}
 
     defaultConfig {
         applicationId = "com.example.liquidlauncher"
