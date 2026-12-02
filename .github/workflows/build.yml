@@ -25,7 +25,7 @@ jobs:
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
 
       - name: Derle
-        run: gradle assembleDebug assembleRelease --stacktrace
+        run: gradle assembleDebug assembleRelease --console=plain
 
       - uses: actions/upload-artifact@v4
         with:
